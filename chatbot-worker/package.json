@@ -1,0 +1,15 @@
+{
+  "name": "chatbot-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare Worker that proxies the Danial Kordmodanlou portfolio chatbot to Gemini.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

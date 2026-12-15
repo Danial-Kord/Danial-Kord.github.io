@@ -1,35 +1,23 @@
-/Latex/resume.pdf
-/Latex/resume.aux
-/Latex/resume.log
-/Latex/resume.out
-./Cover-Letters/
+# This repo is the public portfolio site only: web/ (Next.js → GitHub Pages)
+# and chatbot-worker/ (Cloudflare Worker). web/ has its own .gitignore too.
 
-# CV pipeline
-CV/generated/
-cv_pipeline/__pycache__/
-
-# Next.js CV UI (cv-ui/)
-cv-ui/node_modules/
-cv-ui/.next/
-cv-ui/.env.local
-__pycache__/
+# Secrets and local env files
 .env
-
-# Local referrals/outreach SQLite DB
-CV-Job-System/referrals.db
-CV-Job-System/referrals.db-journal
-CV-Job-System/referrals.db-wal
-CV-Job-System/referrals.db-shm
-/CV/*.pdf
-/CV/*.aux
-/CV/*.log
-/CV/*.out
-
-# Cloudflare Worker (chatbot-backend)
-chatbot-worker/node_modules/
-chatbot-worker/.wrangler/
+web/.env.local
 chatbot-worker/.dev.vars
 
-# Next.js site env (only the example is committed)
-web/.env.local
+# Dependencies and build output
+chatbot-worker/node_modules/
+chatbot-worker/.wrangler/
+__pycache__/
 
+# The CV pipeline, UI, vault, LaTeX CV, cover letters and decks live in the
+# private career-system repo (C:\Projects\career-system), and Dan-Gmail in its
+# own repo. Keep them out of this public repo even if a copy lands here.
+/CV/
+/CV-*/
+/Cover-Letters/
+/Dan-Gmail/
+/career-system/
+*.pptx
+*.db

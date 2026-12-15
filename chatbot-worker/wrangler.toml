@@ -1,0 +1,11 @@
+name = "chatbot-backend"
+main = "src/index.js"
+compatibility_date = "2026-05-11"
+
+# Logs/metrics available via `npm run tail`.
+[observability]
+enabled = true
+
+# GEMINI_API_KEY is provided as a secret:
+#   npx wrangler secret put GEMINI_API_KEY
+# For local dev, place it in .dev.vars (gitignored).
